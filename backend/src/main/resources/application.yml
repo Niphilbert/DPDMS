@@ -22,7 +22,7 @@ spring:
       mail.smtp.starttls.enable: true
 
 server:
-  port: 8080
+  port: ${SERVER_PORT:8085}
 
 management:
   endpoints:

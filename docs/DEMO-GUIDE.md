@@ -90,7 +90,7 @@ One client (Acme Hotels) asks ITZETech for a hotel booking website. The system f
 ## 6. If something goes wrong
 
 - The page does not open: check that both terminals are still running. The backend must say "Started".
-- Port already in use: close the other program that uses port 8080, 5433 or 4200, or start the frontend on another port with: npx ng serve --port 4300
+- Port already in use: close the other program that uses port 8085, 5440 or 4200, or start the frontend on another port with: npx ng serve --port 4300
 - Forgot the administrator password: stop the backend, delete the folder backend/.pgdata, and start again. This also removes the demo data. The administrator is then admin@itzetech.local with the starting password ChangeMe#2026, and the system asks for a new one.
 - A code does not arrive: in development it is shown on the screen and written in the backend terminal.
 - You need fresh demo data: after deleting backend/.pgdata, create the people with Users and access, and register a client on the Register page.

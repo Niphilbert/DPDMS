@@ -2,6 +2,9 @@
   <configuration default="false" name="DPDMS Backend (embedded)" type="Application" factoryName="Application">
     <option name="MAIN_CLASS_NAME" value="com.itzetech.dpdms.DpdmsBackendApplication" />
     <module name="dpdms-backend" />
+    <envs>
+      <env name="EMBEDDED_PG_PORT" value="5440" />
+    </envs>
     <option name="VM_PARAMETERS" value="-Dspring.profiles.active=embedded" />
     <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
     <method v="2">

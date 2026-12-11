@@ -18,7 +18,7 @@ the stage 3 contract (invoices and payments, renewals, support tickets, reports)
 
 You need Java 21 and Node 22 or newer. You do **not** need to install PostgreSQL to try it.
 
-**1. Start the backend** (port 8080). The `embedded` profile starts a real PostgreSQL inside the application and keeps
+**1. Start the backend** (port 8085). The `embedded` profile starts a real PostgreSQL inside the application and keeps
 its data in `backend/.pgdata`:
 
 ```bash

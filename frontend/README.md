@@ -10,14 +10,14 @@ Stage 3 (against `../docs/api-stage3.md`): **invoices and payments** (list with 
 
 ## Run it
 
-You need Node 20 or newer (built with Node 24) and the backend running on `http://localhost:8080`.
+You need Node 20 or newer (built with Node 24) and the backend running on `http://localhost:8085`.
 
 ```bash
 npm install
 npm start
 ```
 
-Open <http://localhost:4200>. `ng serve` forwards every `/api` call to `http://localhost:8080` (see `proxy.conf.json`), so the browser never needs CORS.
+Open <http://localhost:4200>. `ng serve` forwards every `/api` call to `http://localhost:8085` (see `proxy.conf.json`), so the browser never needs CORS.
 
 To try the app without installing PostgreSQL, start the backend with its embedded database: `java -jar dpdms-backend-0.0.1-SNAPSHOT.jar --spring.profiles.active=embedded` (see the backend README).
 
